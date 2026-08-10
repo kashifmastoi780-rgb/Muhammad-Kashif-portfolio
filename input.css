@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Custom styles for menu */
+#menu {
+    background-color: white !important;
+    color: black !important;
+}
